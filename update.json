@@ -1,0 +1,7 @@
+{
+  "versionCode": 13,
+  "versionName": "1.5.2",
+  "notes": "• Ülke grupları varsayılan açık, kapattığın grup hatırlanır\n• 'En hızlı' her basışta pingleri yeniden ölçer\n• Uygulama içi güncelleme",
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk",
+  "sha256": "83087e322bd152a3665e2d606692dc939373117f85d64aa16a27f162b1f412d0"
+}
