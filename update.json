@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6",
-  "notes": "• Açılışta otomatik bağlan\n• Sunucu çökerse otomatik geçiş\n• Ağ kuralları: Wi-Fi / mobil internette bağlan veya bağlanma\n• TV: basılı tutunca açılan menü artık kapanmıyor",
+  "versionCode": 15,
+  "versionName": "1.6.1",
+  "notes": "• TV: kumandayla seçili satır turkuaz çerçeveyle görünür\n• v1.6: açılışta bağlan, sunucu çökerse geçiş, ağ kuralları",
   "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk",
-  "sha256": "2e70c56085f867c9325c558445320fed93a3c16c0f65e51534893846f2d662ff"
+  "sha256": "91ea237d8d51f382a0789b146eba496e30b164bff79b12788dafd805b749c8cb"
 }
