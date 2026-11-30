@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.5.2",
-  "notes": "• Ülke grupları varsayılan açık, kapattığın grup hatırlanır\n• 'En hızlı' her basışta pingleri yeniden ölçer\n• Uygulama içi güncelleme",
+  "versionCode": 14,
+  "versionName": "1.6",
+  "notes": "• Açılışta otomatik bağlan\n• Sunucu çökerse otomatik geçiş\n• Ağ kuralları: Wi-Fi / mobil internette bağlan veya bağlanma\n• TV: basılı tutunca açılan menü artık kapanmıyor",
   "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk",
-  "sha256": "83087e322bd152a3665e2d606692dc939373117f85d64aa16a27f162b1f412d0"
+  "sha256": "2e70c56085f867c9325c558445320fed93a3c16c0f65e51534893846f2d662ff"
 }
