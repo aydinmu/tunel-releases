@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.6.1",
-  "notes": "• TV: kumandayla seçili satır turkuaz çerçeveyle görünür\n• v1.6: açılışta bağlan, sunucu çökerse geçiş, ağ kuralları",
+  "versionCode": 16,
+  "versionName": "1.6.2",
+  "notes": "• Otomatik geçiş artık yanlış alarm vermiyor: 1,5 dk kontrol, geçişten sonra 10 dk bekleme, Auto'da kapalı\n• Geçiş bildirimleri sessiz",
   "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk",
-  "sha256": "91ea237d8d51f382a0789b146eba496e30b164bff79b12788dafd805b749c8cb"
+  "sha256": "59907e83565d7443e4f1ffae827d4585478bc6bd6f7b15036ed109acbd6ead26"
 }
