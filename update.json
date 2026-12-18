@@ -1,7 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.6.2",
-  "notes": "• Otomatik geçiş artık yanlış alarm vermiyor: 1,5 dk kontrol, geçişten sonra 10 dk bekleme, Auto'da kapalı\n• Geçiş bildirimleri sessiz",
-  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk",
-  "sha256": "59907e83565d7443e4f1ffae827d4585478bc6bd6f7b15036ed109acbd6ead26"
+  "packageName": "com.aydin.tunel",
+  "versionCode": 17,
+  "versionName": "1.6.3",
+  "notes": "Eski paket (com.ruslan.tunel) kullanıyorsanız aboneliklerinizi yedekleyin. Yeni paket ayrı kurulur.\nДля старого пакета com.ruslan.tunel сохраните подписки. Новый пакет устанавливается отдельно.",
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=507a002df4765c15cab46401e2d3aa188e675411337e85260db58932596b210f",
+  "sha256": "507a002df4765c15cab46401e2d3aa188e675411337e85260db58932596b210f"
 }
