@@ -1,8 +1,8 @@
 {
   "packageName": "com.aydin.tunel",
-  "versionCode": 22,
-  "versionName": "1.7.0",
-  "notes": "Şifreli yedek, favoriler, abonelik yenileme ve bitiş uyarıları.\nЗашифрованные копии, избранное, обновление подписок и предупреждения об истечении срока.",
-  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=b2cb06ec87e9f7a9fe5492f285a7f1c4a170781bc3cb975a50d67472066b0cfa",
-  "sha256": "b2cb06ec87e9f7a9fe5492f285a7f1c4a170781bc3cb975a50d67472066b0cfa"
+  "versionCode": 23,
+  "versionName": "1.8.0",
+  "notes": "Abonelik düzenleme, akıllı sunucu seçimi, çıkış IP adresi ve hız testi.\nРедактирование подписок, умный выбор сервера, внешний IP и тест скорости.",
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=5cf8e71e1381826e69f76734cdafa5cef293e401b595ac7111260803f50b73ac",
+  "sha256": "5cf8e71e1381826e69f76734cdafa5cef293e401b595ac7111260803f50b73ac"
 }
