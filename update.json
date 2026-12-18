@@ -1,8 +1,8 @@
 {
   "packageName": "com.aydin.tunel",
-  "versionCode": 18,
-  "versionName": "1.6.4",
+  "versionCode": 19,
+  "versionName": "1.6.5",
   "notes": "Eski paket (com.ruslan.tunel) kullanıyorsanız aboneliklerinizi yedekleyin. Yeni paket ayrı kurulur.\nДля старого пакета com.ruslan.tunel сохраните подписки. Новый пакет устанавливается отдельно.",
-  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=de0579e85137b6ac40d16acc02d8dd72ed1f49562c6381e76920b915f6b6cb87",
-  "sha256": "de0579e85137b6ac40d16acc02d8dd72ed1f49562c6381e76920b915f6b6cb87"
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=7f070b58a5ec09d60b2194f27a46ac0fdd5cb9418145ad6cbad48ef6fcbd4584",
+  "sha256": "7f070b58a5ec09d60b2194f27a46ac0fdd5cb9418145ad6cbad48ef6fcbd4584"
 }
