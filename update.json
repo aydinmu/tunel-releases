@@ -1,8 +1,8 @@
 {
   "packageName": "com.aydin.tunel",
-  "versionCode": 24,
-  "versionName": "1.9.0",
-  "notes": "Özel DNS, yönlendirme profilleri, alan adı kuralları ve GeoIP / GeoSite güncellemeleri.\nСвой DNS, профили маршрутизации, правила доменов и обновления GeoIP / GeoSite.",
-  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=beaa581cdfaa0b3498672361faf442953f607901646f6169a4141985291ae05a",
-  "sha256": "beaa581cdfaa0b3498672361faf442953f607901646f6169a4141985291ae05a"
+  "versionCode": 25,
+  "versionName": "1.9.1",
+  "notes": "Mobil ağlarda ping ölçümü iyileştirildi. Bağlantı kesilirse Rusya olarak tanınan sunuculara otomatik geçiş yapılmaz.\nУлучшено измерение пинга в мобильных сетях. При обрыве связи серверы, определённые как российские, исключаются из автоматического переключения.",
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=ee76c14210659196a6f596d1afa2ffd9db6c3e029d8cfe0c8030c26ff7786b8a",
+  "sha256": "ee76c14210659196a6f596d1afa2ffd9db6c3e029d8cfe0c8030c26ff7786b8a"
 }
