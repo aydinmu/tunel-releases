@@ -1,8 +1,8 @@
 {
   "packageName": "com.aydin.tunel",
-  "versionCode": 25,
-  "versionName": "1.9.1",
-  "notes": "Mobil ağlarda ping ölçümü iyileştirildi. Bağlantı kesilirse Rusya olarak tanınan sunuculara otomatik geçiş yapılmaz.\nУлучшено измерение пинга в мобильных сетях. При обрыве связи серверы, определённые как российские, исключаются из автоматического переключения.",
-  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=ee76c14210659196a6f596d1afa2ffd9db6c3e029d8cfe0c8030c26ff7786b8a",
-  "sha256": "ee76c14210659196a6f596d1afa2ffd9db6c3e029d8cfe0c8030c26ff7786b8a"
+  "versionCode": 26,
+  "versionName": "2.0.0",
+  "notes": "Üç tema, konuma göre manzaralar, Akıllı Auto, daraltılabilir abonelikler ve telefonda kaydırınca küçülen bağlantı paneli.\nТри темы, пейзажи по странам, умный выбор сервера, сворачиваемые подписки и компактная панель при прокрутке на телефоне.",
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=31d5470d69f7f86ebe6564264a3d6f6dd5f3bc78a0fdc3ce887bbe20fd48884b",
+  "sha256": "31d5470d69f7f86ebe6564264a3d6f6dd5f3bc78a0fdc3ce887bbe20fd48884b"
 }
