@@ -1,8 +1,8 @@
 {
   "packageName": "com.aydin.tunel",
-  "versionCode": 27,
-  "versionName": "2.0.1",
-  "notes": "Telefon ekranında daha sıkı sunucu listesi ve kaydırmayla yumuşakça küçülen güç düğmesi.\nНа телефоне список серверов стал компактнее, а кнопка подключения плавно уменьшается при прокрутке.",
-  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=ce527d69dae3f46d746eb859d0e321ea3cda31cb42d80bc73fcccc1a3c8e15b4",
-  "sha256": "ce527d69dae3f46d746eb859d0e321ea3cda31cb42d80bc73fcccc1a3c8e15b4"
+  "versionCode": 28,
+  "versionName": "2.0.2",
+  "notes": "Ayarlar, Uygulamalar ve alt menü üç temaya uyumlu buzlu cam görünümüyle yenilendi.\nОбновлены настройки, список приложений и нижнее меню. Эффект матового стекла доступен во всех трёх темах.",
+  "apk": "https://raw.githubusercontent.com/aydinmu/tunel-releases/main/Tunel.apk?v=d7b19c187ac6d16a4b9a336203f2606ead405621fdb6127b3966a03d11c30f48",
+  "sha256": "d7b19c187ac6d16a4b9a336203f2606ead405621fdb6127b3966a03d11c30f48"
 }
